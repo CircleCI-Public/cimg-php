@@ -1,6 +1,6 @@
 # vim:set ft=dockerfile:
 
-FROM cimg/php:8.3.37
+FROM cimg/php:8.3.38
 
 LABEL maintainer="Community & Partner Engineering Team <community-partner@circleci.com>"
 
